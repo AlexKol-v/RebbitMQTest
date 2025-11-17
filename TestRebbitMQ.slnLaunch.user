@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Send\\Send.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "Receive\\Receive.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]
